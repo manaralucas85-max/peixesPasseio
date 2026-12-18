@@ -1,0 +1,6 @@
+{
+  "name": "Aquário de Papelão — Galeria 3D",
+  "description": "Exposição 3D artesanal de vários aquários de papelão gerados proceduralmente com dez espécies de peixes e criaturas de massinha, câmera suave em movimento, trilha musical e gravação de vídeo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
